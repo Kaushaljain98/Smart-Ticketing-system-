@@ -1,0 +1,5 @@
+username,subject,description,priority,admission_chance,fuzzy_category,sentiment
+kaushal,my laptop is giving memory issue ,it has storgae but the nr=ew files are not being saved and error occus as not memory.,Low,47.75,Medium,Neutral
+kaushal,laptop not turning on ,"i am pressing the switch button but laptop is not turning on , its urgent please resovle it fast.",Low,47.76,Medium,Positive
+kaushal,laptop not turning on ,"My laptop stopped working after last night’s update. It won’t even start now. Please help, it’s urgent.",Medium,52.58,Medium,Neutral
+kaushal,Admission confirmation request,submitted my admission form two days ago. Can you please confirm if it has been received and approved?,Urgent,60.83,Medium,Neutral
